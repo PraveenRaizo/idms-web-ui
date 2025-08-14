@@ -1,0 +1,508 @@
+{
+    "data": [
+        {
+            "id": 1,
+            "name": "BI Mail",
+            "description": "BI Mail or Document Type",
+            "startDate": "05-13-2022",
+            "endDate": "05-15-2022",
+            "members":[
+                {
+                    "name": "Ioni Bowcher",
+                    "image": "ionibowcher.png"
+                }
+            ],
+            "completed": false,
+            "inProgress": true,
+            "inReview": false,
+            "unAssigned": false,
+            "status": "Approved",
+            "file_number" : "100023-01",
+            "priority" : "low",
+            "assigned_to": "Christopher Nolen",
+            "scanned_by": "Laura Mercy",
+            "department": "ATIC",
+            "team": "NF Mail"
+        },
+        {
+            "id": 2,
+            "name": "Summons",
+            "description": "BI Summons",
+            "startDate": "05-16-2022",
+            "endDate": "05-20-2022",
+            "members":[
+                {
+                    "name": "Onyama Limba",
+                    "image": "onyamalimba.png"
+                }
+            ],
+            "completed": false,
+            "inProgress": false,
+            "inReview": true,
+            "unAssigned": false,
+            "status": "Waiting",
+            "file_number" : "100024-02",
+            "priority" : "medium",
+            "assigned_to": "Laura Mercy",
+            "scanned_by": "Christopher Nolen",
+            "department": "ATIC",
+            "team": "NF Mail"
+        },
+        {
+            "id": 3,
+            "name": "BI CD Mail",
+            "description": "BI CD Mail",
+            "startDate": "05-17-2022",
+            "endDate": "05-18-2022",
+            "members":[
+                {
+                    "name": "Asiya Javayant",
+                    "image": "asiyajavayant.png"
+                }
+            ],
+            "completed": false,
+            "inProgress": true,
+            "inReview": false,
+            "unAssigned": false,
+            "status": "Approved",
+            "file_number" : "100123-05",
+            "priority" : "least",
+            "assigned_to": "Laura Mercy",
+            "scanned_by": "Christopher Nolen",
+            "department": "ATIC",
+            "team": "NF Mail"
+        },
+        {
+            "id": 4,
+            "name": "BI Mail - No Claim Number",
+            "description": "BI Mail - Add Claim Number",
+            "startDate": "05-20-2022",
+            "endDate": "05-22-2022",
+            "members":[
+                {
+                    "name": "Ivan Magalhaes",
+                    "image": "ivanmagalhaes.png"
+                }
+            ],
+            "completed": false,
+            "inProgress": false,
+            "inReview": true,
+            "unAssigned": false,
+            "status": "Approved",
+            "file_number" : "108023-08",
+            "priority" : "high",
+            "assigned_to": "Christopher Nolen",
+            "scanned_by": "Laura Mercy",
+            "department": "ATIC",
+            "team": "NF Mail"
+        },
+        {
+            "id": 5,
+            "name": "Release",
+            "description": "BI Release",
+            "startDate": "05-24-2022",
+            "endDate": "05-26-2022",
+            "members":[
+                {
+                    "name": "Ioni Bowcher",
+                    "image": "ionibowcher.png"
+                }
+            ],
+            "completed": false,
+            "inProgress": false,
+            "inReview": true,
+            "unAssigned": false,
+            "status": "Waiting",
+            "file_number" : "100823-09",
+            "priority" : "high",
+            "assigned_to": "Laura Mercy",
+            "scanned_by": "Christopher Nolen",
+            "department": "ATIC",
+            "team": "NF Mail"
+        },
+        {
+            "id": 6,
+            "name": "BI Settlements",
+            "description": "BI Settlements",
+            "startDate": "05-13-2022",
+            "endDate": "05-15-2022",
+            "members":[
+                {
+                    "name": "Ivan Magalhaes",
+                    "image": "ivanmagalhaes.png"
+                }
+            ],
+            "completed": false,
+            "inProgress": true,
+            "inReview": false,
+            "unAssigned": false,
+            "status": "Approved",
+            "file_number" : "100723-07",
+            "priority" : "least",
+            "assigned_to": "Christopher Nolen",
+            "scanned_by": "Laura Mercy",
+            "department": "ATIC",
+            "team": "NF Mail"
+        },
+        {
+            "id": 7,
+            "name": "PD Mails",
+            "description": "PD Mail or Document Type",
+            "startDate": "05-13-2022",
+            "endDate": "05-15-2022",
+            "members":[
+                {
+                    "name": "Xuxue Feng",
+                    "image": "xuxuefeng.png"
+                }
+            ],
+            "completed": true,
+            "inProgress": false,
+            "inReview": false,
+            "unAssigned": false,
+            "status": "Complete",
+            "file_number" : "101023-5",
+            "priority" : "medium",
+            "assigned_to": "Laura Mercy",
+            "scanned_by": "Christopher Nolen",
+            "department": "ATIC",
+            "team": "Mail Room"
+        },
+        {
+            "id": 8,
+            "name": "Police Report",
+            "description": "AV Request",
+            "startDate": "05-10-2022",
+            "endDate": "05-12-2022",
+            "members":[
+                {
+                    "name": "Ioni Bowcher",
+                    "image": "ionibowcher.png"
+                }
+            ],
+            "completed": false,
+            "inProgress": false,
+            "inReview": true,
+            "unAssigned": false,
+            "status": "Complete",
+            "file_number" : "107023-08",
+            "priority" : "medium",
+            "assigned_to": "Christopher Nolen",
+            "scanned_by": "Laura Mercy",
+            "department": "ATIC",
+            "team": "Mail Room"
+        },
+        {
+            "id": 9,
+            "name": "Incident Detail",
+            "description": "MV - 104",
+            "startDate": "05-13-2022",
+            "endDate": "05-15-2022",
+            "members":[
+                {
+                    "name": "Ivan Magalhaes",
+                    "image": "ivanmagalhaes.png"
+                }
+            ],
+            "completed": true,
+            "inProgress": false,
+            "inReview": false,
+            "unAssigned": false,
+            "status": "Complete",
+            "file_number" : "100022-01",
+            "priority" : "low",
+            "assigned_to": "Christopher Nolen",
+            "scanned_by": "Laura Mercy",
+            "department": "ATIC",
+            "team": "Mail Room"
+        },
+        {
+            "id": 10,
+            "name": "New Mail",
+            "description": "Start Indexing",
+            "startDate": "05-13-2022",
+            "endDate": "05-15-2022",
+            "members":[
+                {
+                    "name": "Ivan Magalhaes",
+                    "image": "ivanmagalhaes.png"
+                }
+            ],
+            "completed": false,
+            "inProgress": true,
+            "inReview": false,
+            "unAssigned": false,
+            "status": "Waiting",
+            "file_number" : "100028-09",
+            "priority" : "medium",
+            "assigned_to": "Christopher Nolen",
+            "scanned_by": "Laura Mercy",
+            "department": "ATIC",
+            "team": "Mail Room"
+        },
+        {
+            "id": 11,
+            "name": "Under Writing",
+            "description": "Mail Excess Letter(s)",
+            "startDate": "05-13-2022",
+            "endDate": "05-15-2022",
+            "members":[
+                {
+                    "name": "Ivan Magalhaes",
+                    "image": "ivanmagalhaes.png"
+                }
+            ],
+            "completed": false,
+            "inProgress": false,
+            "inReview": false,
+            "unAssigned": false,
+            "status": "Waiting",
+            "file_number" : "100028-09",
+            "priority" : "low",
+            "assigned_to": "Christopher Nolen",
+            "scanned_by": "Laura Mercy",
+            "department": "ATIC",
+            "team": "Mail Room"
+        },
+        {
+            "id": 12,
+            "name": "BI Mail",
+            "description": "BI Mail or Document Type",
+            "startDate": "05-13-2022",
+            "endDate": "05-15-2022",
+            "members":[
+                {
+                    "name": "Ioni Bowcher",
+                    "image": "ionibowcher.png"
+                }
+            ],
+            "completed": false,
+            "inProgress": true,
+            "inReview": false,
+            "unAssigned": false,
+            "status": "Approved",
+            "file_number" : "100023-01",
+            "priority" : "low",
+            "assigned_to": "Christopher Nolen",
+            "scanned_by": "Laura Mercy",
+            "department": "ATIC",
+            "team": "NF Mail"
+        },
+        {
+            "id": 13,
+            "name": "BI Mail",
+            "description": "BI Mail or Document Type",
+            "startDate": "05-13-2022",
+            "endDate": "05-15-2022",
+            "members":[
+                {
+                    "name": "Ioni Bowcher",
+                    "image": "ionibowcher.png"
+                }
+            ],
+            "completed": false,
+            "inProgress": false,
+            "inReview": false,
+            "unAssigned": false,
+            "status": "Approved",
+            "file_number" : "100023-01",
+            "priority" : "low",
+            "assigned_to": "Christopher Nolen",
+            "scanned_by": "Laura Mercy",
+            "department": "ATIC",
+            "team": "NF Mail"
+        },
+        {
+            "id": 14,
+            "name": "New Mail",
+            "description": "Start Indexing",
+            "startDate": "05-13-2022",
+            "endDate": "05-15-2022",
+            "members":[
+                {
+                    "name": "Ivan Magalhaes",
+                    "image": "ivanmagalhaes.png"
+                }
+            ],
+            "completed": false,
+            "inProgress": false,
+            "inReview": false,
+            "unAssigned": false,
+            "status": "Waiting",
+            "file_number" : "100028-09",
+            "priority" : "medium",
+            "assigned_to": "Christopher Nolen",
+            "scanned_by": "Laura Mercy",
+            "department": "ATIC",
+            "team": "Mail Room"
+        },
+        {
+            "id": 15,
+            "name": "PD Mails",
+            "description": "PD Mail or Document Type",
+            "startDate": "05-13-2022",
+            "endDate": "05-15-2022",
+            "members":[
+                {
+                    "name": "Xuxue Feng",
+                    "image": "xuxuefeng.png"
+                }
+            ],
+            "completed": false,
+            "inProgress": false,
+            "inReview": false,
+            "unAssigned": false,
+            "status": "Complete",
+            "file_number" : "101023-05",
+            "priority" : "medium",
+            "assigned_to": "Laura Mercy",
+            "scanned_by": "Christopher Nolen",
+            "department": "ATIC",
+            "team": "Mail Room"
+        },
+        {
+            "id": 16,
+            "name": "Police Report",
+            "description": "AV Request",
+            "startDate": "05-10-2022",
+            "endDate": "05-12-2022",
+            "members":[
+                {
+                    "name": "Ioni Bowcher",
+                    "image": "ionibowcher.png"
+                }
+            ],
+            "completed": false,
+            "inProgress": false,
+            "inReview": false,
+            "unAssigned": false,
+            "status": "Complete",
+            "file_number" : "107023-08",
+            "priority" : "medium",
+            "assigned_to": "Christopher Nolen",
+            "scanned_by": "Laura Mercy",
+            "department": "ATIC",
+            "team": "Mail Room"
+        },
+        {
+            "id": 17,
+            "name": "Police Report",
+            "description": "AV Request",
+            "startDate": "05-10-2022",
+            "endDate": "05-12-2022",
+            "members":[
+                {
+                    "name": "Ioni Bowcher",
+                    "image": "ionibowcher.png"
+                }
+            ],
+            "completed": false,
+            "inProgress": false,
+            "inReview": false,
+            "unAssigned": true,
+            "status": "Complete",
+            "file_number" : "107023-01",
+            "priority" : "high",
+            "assigned_to": "Christopher Nolen",
+            "scanned_by": "Laura Mercy",
+            "department": "ATIC",
+            "team": "Mail Room"
+        },
+        {
+            "id": 18,
+            "name": "New Mail",
+            "description": "Start Indexing",
+            "startDate": "05-13-2022",
+            "endDate": "05-15-2022",
+            "members":[
+                {
+                    "name": "Ivan Magalhaes",
+                    "image": "ivanmagalhaes.png"
+                }
+            ],
+            "completed": false,
+            "inProgress": false,
+            "inReview": false,
+            "unAssigned": true,
+            "status": "Waiting",
+            "file_number" : "100028-09",
+            "priority" : "low",
+            "assigned_to": "Christopher Nolen",
+            "scanned_by": "Laura Mercy",
+            "department": "ATIC",
+            "team": "Mail Room"
+        },
+        {
+            "id": 19,
+            "name": "PD Mails",
+            "description": "PD Mail or Document Type",
+            "startDate": "05-13-2022",
+            "endDate": "05-15-2022",
+            "members":[
+                {
+                    "name": "Xuxue Feng",
+                    "image": "xuxuefeng.png"
+                }
+            ],
+            "completed": false,
+            "inProgress": false,
+            "inReview": false,
+            "unAssigned": true,
+            "status": "Complete",
+            "file_number" : "101023-05",
+            "priority" : "medium",
+            "assigned_to": "Laura Mercy",
+            "scanned_by": "Christopher Nolen",
+            "department": "ATIC",
+            "team": "Mail Room"
+        },
+        {
+            "id": 3,
+            "name": "BI CD Mail",
+            "description": "BI CD Mail",
+            "startDate": "05-17-2022",
+            "endDate": "05-18-2022",
+            "members":[
+                {
+                    "name": "Asiya Javayant",
+                    "image": "asiyajavayant.png"
+                }
+            ],
+            "completed": false,
+            "inProgress": false,
+            "inReview": true,
+            "unAssigned": false,
+            "status": "Approved",
+            "file_number" : "100123-02",
+            "priority" : "least",
+            "assigned_to": "Laura Mercy",
+            "scanned_by": "Christopher Nolen",
+            "department": "ATIC",
+            "team": "NF Mail"
+        },
+        {
+            "id": 4,
+            "name": "BI Mail - No Claim Number",
+            "description": "BI Mail - Add Claim Number",
+            "startDate": "05-20-2022",
+            "endDate": "05-22-2022",
+            "members":[
+                {
+                    "name": "Ivan Magalhaes",
+                    "image": "ivanmagalhaes.png"
+                }
+            ],
+            "completed": true,
+            "inProgress": false,
+            "inReview": false,
+            "unAssigned": false,
+            "status": "Approved",
+            "file_number" : "108023-18",
+            "priority" : "high",
+            "assigned_to": "Christopher Nolen",
+            "scanned_by": "Laura Mercy",
+            "department": "ATIC",
+            "team": "NF Mail"
+        }
+    ]
+}

@@ -1,0 +1,65 @@
+{
+	"data": [
+		{
+			
+			"Notification": "Document Upload Confirmation",
+			"Recipients": "Admin",
+			"Status": "07/15/2024",
+            "accessControl": true ,
+            "id":1
+			
+			
+		},
+		{
+			
+			"Notification": "Pending Approval Reminder",
+			"Recipients": "Admin, Assignee",
+			"last_modified_at": "07/07/2024",
+            "accessControl": false ,
+            "id":2		
+		},
+		{
+			"Notification": "Task Deadline Alert",
+			"Recipients": "Assignee",
+			"last_modified_at": "07/02/2024",
+            "accessControl": true ,
+            "id":3
+			
+		},
+		{
+			
+			"Notification": "Workflow Task Assignment",
+			"Recipients": "Assignee",
+			"last_modified_at": "06/17/2024",
+           " accessControl":false ,
+           "id":4
+			
+		},
+        {
+			
+			"Notification": "Document Sharing and Access",
+			"Recipients": "Assignee",
+			"last_modified_at": "06/03/2024",
+			"accessControl": false,
+            "id":5
+		},
+        {
+			
+			"Notification": "Access Request Notification",
+			"Recipients": "Admin",
+			"last_modified_at": "05/21/2024",
+            "accessControl": true ,
+            "id":6
+			
+		},
+        {
+			
+			"Notification": "Pending Approval Reminder",
+			"Recipients": "Admin, Assignee",
+			"last_modified_at": "06/03/2024",
+            "accessControl": true ,
+            "id":7
+			
+		}
+	]
+}

@@ -1,0 +1,60 @@
+{
+	"data": [
+		{
+			
+			"Team": "HR Support",
+			"created_by": "James Charles",
+			"last_modified_at": "07/15/2024",
+			"NoOfUsers": "07"
+		},
+		{
+			
+			"Team": "Legal Support",
+			"created_by": "Leo Sana",
+			"last_modified_at": "07/07/2024",
+			"NoOfUsers": "15"
+		},
+		{
+			"Team": "Customer Support",
+			"created_by": "Ben Marques",
+			"last_modified_at": "07/02/2024",
+			"NoOfUsers": "02"
+		},
+		{
+			
+			"Team": "Approval Verification",
+			"created_by": "Frank Parker",
+			"last_modified_at": "06/17/2024",
+			"NoOfUsers": "12"
+		},
+        {
+			
+			"Team": "AV Team",
+			"created_by": "Peter Henry",
+			"last_modified_at": "06/03/2024",
+			"NoOfUsers":"08"
+		},
+        {
+			
+			"Team": "IME Approval",
+			"created_by": "Jason Cameron",
+			"last_modified_at": "05/21/2024",
+			"NoOfUsers": "05"
+		},
+        {
+			
+			"Team": "NF Documents Team",
+			"created_by": "Peter Henry",
+			"last_modified_at": "06/03/2024",
+			"NoOfUsers":"08"
+		},
+        {
+			
+			"Team": "Medical Bill Examiners",
+			"created_by": "Jason Cameron",
+			"last_modified_at": "05/21/2024",
+			"NoOfUsers":"05"
+		}
+		
+	]
+}

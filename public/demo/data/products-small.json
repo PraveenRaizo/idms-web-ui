@@ -1,0 +1,61 @@
+{
+	"data": [
+		{
+			"id": "1000",
+			"code": "f230fh0g3",
+			"name": "Bamboo Watch",
+			"description": "Product Description",
+			"image": "bamboo-watch.jpg",
+			"price": 65,
+			"category": "NF Processing",
+			"quantity": 24,
+			"inventoryStatus": "Modified",
+			"rating": 5,
+			"location":"hyd",
+			"time":"8:45"
+		},
+		{
+			"id": "1001",
+			"code": "nvklal433",
+			"name": "Black Watch",
+			"description": "Product Description",
+			"image": "black-watch.jpg",
+			"price": 72,
+			"category": "ARR Follow Up",
+			"quantity": 61,
+			"inventoryStatus": "Reviewed",
+			"rating": 4,
+			"location":"hyd",
+			"time":"8:45"
+		},
+		{
+			"id": "1002",
+			"code": "zz21cz3c1",
+			"name": "Blue Band",
+			"description": "Product Description",
+			"image": "blue-band.jpg",
+			"price": 79,
+			"category": "Medical Bill Repricing",
+			"quantity": 2,
+			"inventoryStatus": "Added",
+			"rating": 3,
+			"location":"hyd",
+			"time":"8:45"
+		},
+		{
+			"id": "1003",
+			"code": "244wgerg2",
+			"name": "Blue T-Shirt",
+			"description": "Product Description",
+			"image": "blue-t-shirt.jpg",
+			"price": 29,
+			"category": "AV Request Approval",
+			"quantity": 25,
+			"inventoryStatus": "Added",
+			"rating": 5,
+			"location":"hyd",
+			"time":"8:45"
+		}
+		
+	]
+}

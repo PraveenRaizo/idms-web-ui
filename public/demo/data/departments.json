@@ -1,0 +1,62 @@
+
+
+{
+	"data": [
+		{
+			
+			"Team": "Bodily Injured",
+			"created_by": "James Charles",
+			"last_modified_at": "07/15/2024",
+			"NoOfTeams": "07"
+		},
+		{
+			
+			"Team": "No Fault",
+			"created_by": "Leo Sana",
+			"last_modified_at": "07/07/2024",
+			"NoOfTeams": "15"
+		},
+		{
+			"Team": "Property Damage",
+			"created_by": "Ben Marques",
+			"last_modified_at": "07/02/2024",
+			"NoOfTeams": "02"
+		},
+		{
+			
+			"Team": "Human Resources",
+			"created_by": "Frank Parker",
+			"last_modified_at": "06/17/2024",
+			"NoOfTeams": "12"
+		},
+		{
+			
+			"Team": "Public Relations",
+			"created_by": "Peter Henry",
+			"last_modified_at": "06/03/2024",
+			"NoOfTeams": "08"
+		},
+        {
+			
+			"Team": "Legal",
+			"created_by": "Jason Cameron",
+			"last_modified_at": "05/21/2024",
+			"NoOfTeams": "05"
+		},
+        {
+			
+			"Team": "Personal Injury",
+			"created_by": "Jacob Lloyd",
+			"last_modified_at": "05/21/2024",
+			"NoOfTeams": "05"
+		},
+        {
+			
+			"Team": "Workers Compensation",
+			"created_by": "Lena Anderson",
+			"last_modified_at": "05/21/2024",
+			"NoOfTeams": "05"
+		}
+		
+	]
+}

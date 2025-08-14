@@ -1,0 +1,12 @@
+$primaryLightColor: rgba(100, 131, 237, 1) !default;
+$primaryColor: rgba(0, 73, 143, 1) !default;
+$primaryDarkColor: rgba(43, 58, 74, 1) !default;
+$primaryDarkerColor: rgba(31, 36, 48, 1) !default;
+$primaryTextColor: #ffffff !default;
+
+$highlightBg: $primaryColor !default;
+$highlightTextColor: $primaryTextColor !default;
+
+@import '../_variables';
+@import '../../theme-base/_components';
+@import '../../extensions/_vendor_extensions';

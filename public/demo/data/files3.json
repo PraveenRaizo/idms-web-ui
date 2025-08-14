@@ -1,0 +1,32 @@
+{
+    "data":[
+   {
+    "key": "0",
+    "label": "Home",
+    
+    "icon": "pi pi-fw pi-home",
+    "children": [{
+        "key": "0-0",
+        "label": "{Policy}",
+        
+        "icon": "pi pi-fw pi-folder",
+        "children": [{ "key": "0-0-0", "label": "Expenses.doc", "icon": "pi pi-fw pi-file", "data": "Expenses Document" }, { "key": "0-0-1", "label": "Resume.doc", "icon": "pi pi-fw pi-file", "data": "Resume Document" }]
+    },
+    {
+        "key": "0-1",
+        "label": "{Claim}",
+      
+        "icon": "pi pi-fw pi-folder",
+        "children": [{ "key": "0-1-0", "label": "Invoices.txt", "icon": "pi pi-fw pi-file", "data": "Invoices for this month" }]
+    },
+    {
+        "key": "0-1",
+        "label": "Medical Bill Package",
+       
+        "icon": "pi pi-fw pi-folder",
+        "children": [{ "key": "0-1-0", "label": "Invoices.txt", "icon": "pi pi-fw pi-file", "data": "Invoices for this month" }]
+    }
+]
+   }
+  ]
+}
